@@ -5786,16 +5786,12 @@
             for(let j=0 ; j<5  ; j++){
                 if(word.charAt(j)==currentValue.charAt(j)){
                     cols[(i*5)+j].style.backgroundColor="green";
-                    document.getElementById(currentValue.charAt(j)).style.backgroundColor="green";
-
                 }
                 else if(word.includes(currentValue.charAt(j))){
                     cols[(i*5)+j].style.backgroundColor="yellow";
-                    document.getElementById(currentValue.charAt(j)).style.backgroundColor="green";
                 }
                 else{
-                   cols[(i*5)+j].style.backgroundColor="gray";
-                   document.getElementById(currentValue.charAt(j)).style.backgroundColor="gray"; 
+                   cols[(i*5)+j].style.backgroundColor="gray"; 
                 }
                 cols[(i*5)+j].innerHTML=currentValue.charAt(j);
                 
